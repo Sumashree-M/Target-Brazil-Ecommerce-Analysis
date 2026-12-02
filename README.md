@@ -1,4 +1,4 @@
-Analyzing Target's Operations in Brazil (2016–2018)
+nalyzing Target's Operations in Brazil (2016–2018)
 
 Project Overview
 
